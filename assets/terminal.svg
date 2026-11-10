@@ -45,7 +45,7 @@
 
   <!-- info -->
   <g opacity="0"><set attributeName="opacity" to="1" begin="1.40s" fill="freeze"/>
-    <text x="330" y="118"><tspan class="gb">sadik</tspan><tspan class="m">@</tspan><tspan class="gb">github</tspan></text>
+    <text x="330" y="118"><tspan class="gb">sadik-malik</tspan><tspan class="m">@</tspan><tspan class="gb">github</tspan></text>
     <text x="330" y="138" class="m">────────────────────</text>
   </g>
   <g opacity="0"><set attributeName="opacity" to="1" begin="1.50s" fill="freeze"/>
