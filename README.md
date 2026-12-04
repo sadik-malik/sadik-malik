@@ -6,7 +6,7 @@
 
 </div>
 
-I am a **full-stack web developer based in Delhi NCR, India**, building fast, accessible websites and web applications with **Next.js, React, Wordpress, and Astro**. I also work with **Node.js, PHP and Python**.
+I am a **full-stack web developer based in Delhi NCR, India**, building fast, accessible websites and web applications with **Next.js, React, Wordpress, and Astro**. I also work with **Node.js, PHP, Python and Rust**.
 
 I am currently exploring **AI coding tools, coding agents, and developer workflows**, and building practical tools that make software development faster.
 
@@ -22,5 +22,5 @@ I am currently exploring **AI coding tools, coding agents, and developer workflo
 
 ## Technologies
 
-**Frontend:** React, Next.js, Astro, TypeScript, JavaScript, Tailwind CSS, shadcn/ui, MUI  
-**Backend:** Node.js, PHP, WordPress 
+**Frontend:** React, Next.js, Astro, TypeScript & JavaScript
+**Backend:** Node.js, PHP, Python, Rust
